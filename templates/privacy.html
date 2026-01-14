@@ -1,0 +1,14 @@
+{% extends "base.html" %}
+
+{% block title %}Privacy Policy{% endblock %}
+
+{% block content %}
+<h2>Privacy Policy</h2>
+<p>Your privacy is important to us. Here is how we handle your data:</p>
+<ul>
+    <li><strong>Personal Information:</strong> We do not store any personal information on our servers or in a database.</li>
+    <li><strong>Contact Form:</strong> When you fill out the form, your Name, Email, and Message are sent directly to us via email so we can reply to you. This information is never sold or shared with third parties.</li>
+    <li><strong>Cookies:</strong> This site may use "session cookies" only to help the website function properly.</li>
+</ul>
+<p>If you have any questions about our privacy practices, please <a href="{{ url_for('contact') }}">contact us</a>.</p>
+{% endblock %}

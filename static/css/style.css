@@ -1,0 +1,138 @@
+    .bd-placeholder-img {
+    font-size: 1.125rem;
+    text-anchor: middle;
+    -webkit-user-select: none;
+    -moz-user-select: none;
+    user-select: none;
+    }
+
+    @media (min-width: 768px) {
+    .bd-placeholder-img-lg {
+        font-size: 3.5rem;
+    }
+    }
+    /* Hero carousel sizing */
+    .hero-carousel {
+        height: 75vh;
+        min-height: 360px;
+        overflow: hidden;
+    }
+    .hero-carousel .carousel-item svg,
+    .hero-carousel .carousel-item .bd-placeholder-img {
+        height: 75vh;
+        width: 100%;
+        object-fit: cover;
+    }
+
+    /* About box scroll */
+    .about-box {
+        max-height: 260px;
+        overflow: auto;
+    }
+
+    /* Dark canvas to mask carousel transition flashes */
+    .hero-carousel,
+    .hero-carousel .carousel,
+    .hero-carousel .carousel-inner,
+    .hero-carousel .carousel-item {
+        background-color: #0b0b0d; /* very dark */
+        color: #fff;
+    }
+
+.animated-bg {
+    background: linear-gradient(-45deg, #ee7752, #e73c7e, #23a6d5, #23d5ab);
+    background-size: 400% 400%;
+    animation: gradient 15s ease infinite;
+}
+
+@keyframes gradient {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+}
+
+
+
+/* Makes the input boxes taller and more rounded */
+input, textarea {
+    border-radius: 10px !important;
+    padding: 12px 15px !important;
+    border: 2px solid #eee !important;
+    transition: all 0.3s ease;
+}
+
+/* Adds a glow effect when you click into a box */
+input:focus, textarea:focus {
+    border-color: #007bff !important;
+    box-shadow: 0 0 10px rgba(0, 123, 255, 0.2) !important;
+}
+
+/* TARGETS THE BUTTON: Centers it and makes it big/premium */
+.btn-primary {
+    display: block;
+    width: 100%; /* Makes it fill the space */
+    margin-top: 20px;
+    padding: 12px;
+    border-radius: 30px; /* Round pill shape */
+    font-weight: bold;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    background: linear-gradient(45deg, #007bff, #0056b3);
+    border: none;
+}
+#contact {
+    background-image: url('../assets/milfard image.jpg'); /* path relative to this CSS file */
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    min-height: calc(100vh - 100px); /* reduce to account for padding and header to avoid scrollbars */
+    padding: 50px 0;
+    box-sizing: border-box;
+    overflow: hidden;
+}
+
+/* This targets the container for the messages */
+#Warnings {
+    margin-top: 20px;
+}
+
+/* This makes the alert box much more intense */
+.alert-danger {
+    border: 3px solid #ff0000 !important; /* Thick red border */
+    background-color: #fff0f0 !important; /* Light red background */
+    color: #a94442 !important;            /* Dark red text */
+    font-weight: bold;
+    font-size: 1.2rem;                    /* Makes text larger */
+    animation: pulse-red 2s infinite;      /* Adds a "flashing" animation */
+    box-shadow: 0 0 15px rgba(255, 0, 0, 0.4);
+}
+
+/* The animation that makes it "flash" */
+@keyframes pulse-red {
+    0% { box-shadow: 0 0 0px rgba(255, 0, 0, 0.7); }
+    50% { box-shadow: 0 0 25px rgba(255, 0, 0, 0.9); }
+    100% { box-shadow: 0 0 0px rgba(255, 0, 0, 0.7); }
+}
+
+/* Success alert styling */
+.alert-success {
+    border: 2px solid #2e7d32 !important;
+    background-color: #e8f5e9 !important;
+    color: #1b5e20 !important;
+    font-weight: 600;
+}
+
+/* Fallback for plain "message" category if used elsewhere */
+.alert-message {
+    border: 1px solid #0d6efd;
+    background-color: rgba(13,110,253,0.08);
+    color: #0d6efd;
+}
+.link-dark {
+    transition: color 0.3s ease;
+}
+
+.link-dark:hover {
+    color: #007bff !important; /* Turns blue when you hover */
+    text-decoration: underline !important;
+}

@@ -1,0 +1,11 @@
+{% extends "base.html" %}
+
+{% block title %}Contact{% endblock %}
+
+{% block content %}
+  <div class="container py-5">
+    <h2>Message Sent Successfully!</h2>
+    <p>Your message has been sent. Thank you for contacting us.</p>
+    <a href="{{ url_for('home') }}" class="btn btn-primary">Return to Home</a>
+  </div>
+{% endblock %}

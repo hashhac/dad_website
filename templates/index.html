@@ -1,0 +1,71 @@
+{% extends "base.html" %}
+
+{% block title %}Home{% endblock %}
+
+{% block content %}
+
+
+
+<!-- Large carousel as hero (about 3/4 viewport height) -->
+<section class="hero-carousel">
+  <div id="myCarousel" class="carousel slide h-100" data-bs-ride="carousel">
+    <div class="carousel-indicators">
+      <button type="button" data-bs-target="#myCarousel" data-bs-slide-to="0" class="active" aria-label="Slide 1"></button>
+      <button type="button" data-bs-target="#myCarousel" data-bs-slide-to="1" aria-label="Slide 2"></button>
+      <button type="button" data-bs-target="#myCarousel" data-bs-slide-to="2" aria-label="Slide 3"></button>
+    </div>
+    <div class="carousel-inner h-100">
+      <div class="carousel-item active h-100">
+      <img src="{{ url_for('static', filename='assets/low level irregation pixi art wheet field.jpg') }}" alt="Description of your image" class="bd-placeholder-img d-block w-100" width="100%" height="100%">
+        <div class="container">
+          <div class="carousel-caption text-start">
+            <h1>Example headline.</h1>
+            <p>Some representative placeholder content for the first slide of the carousel.</p>
+          </div>
+        </div>
+      </div>
+      <div class="carousel-item h-100">
+       <img src="{{ url_for('static', filename='assets/large_scale_irgation_pixi_art_theres.jpg') }}" alt="Description of your image" class="bd-placeholder-img d-block w-100" width="100%" height="100%">
+        <div class="container">
+          <div class="carousel-caption">
+            <h1>Another example headline.</h1>
+            <p>Some representative placeholder content for the second slide of the carousel.</p>
+          </div>
+        </div>
+      </div>
+      <div class="carousel-item h-100">
+        <img src="{{ url_for('static', filename='assets/Ian photo 1.jpg') }}" alt="Description of your image" class="bd-placeholder-img d-block w-100" width="100%" height="100%">
+        <div class="container">
+          <div class="carousel-caption text-end">
+            <h1>One more for good measure.</h1>
+            <p>Some representative placeholder content for the third slide of this carousel.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+    <button class="carousel-control-prev" type="button" data-bs-target="#myCarousel" data-bs-slide="prev">
+      <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+      <span class="visually-hidden">Previous</span>
+    </button>
+    <button class="carousel-control-next" type="button" data-bs-target="#myCarousel" data-bs-slide="next">
+      <span class="carousel-control-next-icon" aria-hidden="true"></span>
+      <span class="visually-hidden">Next</span>
+    </button>
+  </div>
+</section>
+
+<!-- About / user text below carousel -->
+<section class="container py-5">
+  <div class="row">
+    <div class="col-12">
+      <h2>About</h2>
+      <div class="about-box border rounded p-3">
+        <p>This is some text about the user (your dad). Put whatever bio or description you like here. The box is scrollable if the content is long.</p>
+        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Cras sit amet nibh ut nisl gravida faucibus. Integer posuere, urna at hendrerit facilisis, nunc urna porta dui, vitae vulputate velit eros a massa.</p>
+        <p>More content to show the scrollbar. Repeat as needed.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+{% endblock %}
